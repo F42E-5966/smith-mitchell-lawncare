@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smith and Mitchell Lawn Care Professionals - Printable Flyer</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.flyer {
+    width: 8.5in;
+    height: 11in;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+/* Top banner - deep green */
+.top-banner {
+    background: #0d4a1c;
+    height: 180px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.top-banner::after {
+    content: '';
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: #0d4a1c;
+    clip-path: polygon(0 0, 50% 100%, 100% 0);
+}
+
+.scissors {
+    font-size: 50px;
+    margin-bottom: 10px;
+    z-index: 10;
+}
+
+.company-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 4px;
+    line-height: 1;
+    z-index: 10;
+}
+
+.company-sub {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: #7ee787;
+    text-align: center;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    z-index: 10;
+    margin-top: 5px;
+}
+
+/* Main content area */
+.content {
+    padding: 60px 70px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Tagline section */
+.tagline-section {
+    text-align: center;
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+.tagline-main {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: #0d4a1c;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.tagline-sub {
+    font-size: 18px;
+    color: #555;
+    font-weight: 300;
+    letter-spacing: 2px;
+    font-style: italic;
+}
+
+/* Divider */
+.divider {
+    width: 120px;
+    height: 4px;
+    background: #0d4a1c;
+    margin: 0 auto 50px;
+}
+
+/* Services grid */
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.service-card {
+    background: #f8f9f5;
+    border: 2px solid #0d4a1c;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: center;
+    position: relative;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 4px;
+    background: #0d4a1c;
+}
+
+.service-icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.service-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+    color: #0d4a1c;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.service-desc {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+/* Free estimate banner */
+.estimate-banner {
+    background: #0d4a1c;
+    color: #ffffff;
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.estimate-text {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    letter-spacing: 4px;
+}
+
+.estimate-sub {
+    font-size: 14px;
+    color: #7ee787;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+/* Contact section */
+.contact-section {
+    text-align: center;
+    width: 100%;
+    padding-top: 20px;
+    border-top: 3px solid #0d4a1c;
+}
+
+.phone {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 56px;
+    color: #0d4a1c;
+    letter-spacing: 3px;
+    line-height: 1;
+}
+
+.phone-label {
+    font-size: 14px;
+    color: #888;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 10px 0 15px;
+}
+
+.footer-text {
+    font-size: 13px;
+    color: #999;
+    font-style: italic;
+}
+
+/* Bottom grass decoration */
+.bottom-grass {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 40px;
+    background: #0d4a1c;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.grass-tuft {
+    font-size: 30px;
+    line-height: 1;
+    margin: 0 -5px;
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+    .flyer {
+        box-shadow: none;
+        width: 8.5in;
+        height: 11in;
+    }
+}
+
+@page {
+    size: 8.5in 11in;
+    margin: 0;
+}
+</style>
+</head>
+<body>
+
+<div class="flyer">
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="scissors">✂️</div>
+        <div class="company-name">SMITH AND MITCHELL</div>
+        <div class="company-sub">Lawn Care Professionals</div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <div class="tagline-section">
+            <div class="tagline-main">A HAIRCUT FOR YOUR LAWN</div>
+            <div class="tagline-sub">No mullets. No comb-overs. Just clean lines.</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">💰</div>
+                <div class="service-title">FREE ESTIMATES</div>
+                <div class="service-desc">No obligation. No awkward sales pitch. We'll take a look and give you the real number.</div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📅</div>
+                <div class="service-title">BI-WEEKLY CUTS</div>
+                <div class="service-desc">The standing appointment your lawn deserves. Reliable, consistent, and never "running late."</div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🌿</div>
+                <div class="service-title">SEASONAL RATES</div>
+                <div class="service-desc">Set it and forget it. Bulk pricing that actually saves you money. Commitment looks good on you.</div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🚨</div>
+                <div class="service-title">SINGLE JOBS</div>
+                <div class="service-desc">The "oh no, company is coming" special. One-time cuts. No questions. No judgment.</div>
+            </div>
+        </div>
+
+        <div class="estimate-banner">
+            <div class="estimate-text">FREE ESTIMATES</div>
+            <div class="estimate-sub">CALL OR TEXT TODAY — WE ANSWER</div>
+        </div>
+
+        <div class="contact-section">
+            <div class="phone">[YOUR NUMBER]</div>
+            <div class="phone-label">Smith and Mitchell Lawn Care Professionals</div>
+            <div class="footer-text">We cut grass and go home. That's the whole pitch.</div>
+        </div>
+    </div>
+
+    <!-- Bottom Grass -->
+    <div class="bottom-grass">
+        <span class="grass-tuft">🌱</span>
+        <span class="grass-tuft">🌿</span>
+        <span class="grass-tuft">🌱</span>
+        <span class="grass-tuft">🌿</span>
+        <span class="grass-tuft">🌱</span>
+        <span class="grass-tuft">🌿</span>
+        <span class="grass-tuft">🌱</span>
+        <span class="grass-tuft">🌿</span>
+        <span class="grass-tuft">🌱</span>
+        <span class="grass-tuft">🌿</span>
+        <span class="grass-tuft">🌱</span>
+        <span class="grass-tuft">🌿</span>
+        <span class="grass-tuft">🌱</span>
+    </div>
+</div>
+
+</body>
+</html>
